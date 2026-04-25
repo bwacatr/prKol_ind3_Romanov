@@ -1,0 +1,16 @@
+C:\Users\305-7\Desktop\Романов ПР-21\prKol_ind3_Romanov\bin\Debug\net5.0\prKol_ind3_Romanov.exe
+C:\Users\305-7\Desktop\Романов ПР-21\prKol_ind3_Romanov\bin\Debug\net5.0\prKol_ind3_Romanov.deps.json
+C:\Users\305-7\Desktop\Романов ПР-21\prKol_ind3_Romanov\bin\Debug\net5.0\prKol_ind3_Romanov.runtimeconfig.json
+C:\Users\305-7\Desktop\Романов ПР-21\prKol_ind3_Romanov\bin\Debug\net5.0\prKol_ind3_Romanov.runtimeconfig.dev.json
+C:\Users\305-7\Desktop\Романов ПР-21\prKol_ind3_Romanov\bin\Debug\net5.0\prKol_ind3_Romanov.dll
+C:\Users\305-7\Desktop\Романов ПР-21\prKol_ind3_Romanov\bin\Debug\net5.0\ref\prKol_ind3_Romanov.dll
+C:\Users\305-7\Desktop\Романов ПР-21\prKol_ind3_Romanov\bin\Debug\net5.0\prKol_ind3_Romanov.pdb
+C:\Users\305-7\Desktop\Романов ПР-21\prKol_ind3_Romanov\obj\Debug\net5.0\prKol_ind3_Romanov.csproj.AssemblyReference.cache
+C:\Users\305-7\Desktop\Романов ПР-21\prKol_ind3_Romanov\obj\Debug\net5.0\prKol_ind3_Romanov.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\305-7\Desktop\Романов ПР-21\prKol_ind3_Romanov\obj\Debug\net5.0\prKol_ind3_Romanov.AssemblyInfoInputs.cache
+C:\Users\305-7\Desktop\Романов ПР-21\prKol_ind3_Romanov\obj\Debug\net5.0\prKol_ind3_Romanov.AssemblyInfo.cs
+C:\Users\305-7\Desktop\Романов ПР-21\prKol_ind3_Romanov\obj\Debug\net5.0\prKol_ind3_Romanov.csproj.CoreCompileInputs.cache
+C:\Users\305-7\Desktop\Романов ПР-21\prKol_ind3_Romanov\obj\Debug\net5.0\prKol_ind3_Romanov.dll
+C:\Users\305-7\Desktop\Романов ПР-21\prKol_ind3_Romanov\obj\Debug\net5.0\ref\prKol_ind3_Romanov.dll
+C:\Users\305-7\Desktop\Романов ПР-21\prKol_ind3_Romanov\obj\Debug\net5.0\prKol_ind3_Romanov.pdb
+C:\Users\305-7\Desktop\Романов ПР-21\prKol_ind3_Romanov\obj\Debug\net5.0\prKol_ind3_Romanov.genruntimeconfig.cache
